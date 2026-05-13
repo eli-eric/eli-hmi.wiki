@@ -79,4 +79,4 @@ See [[runbooks-running-mock-backend]].
 
 ## Source-of-truth README
 
-[`backend/mockup-websocket-server/readme.md`](../../backend/mockup-websocket-server/readme.md).
+[`backend/mockup-websocket-server/readme.md`](https://github.com/eli-eric/eli-hmi/blob/main/backend/mockup-websocket-server/readme.md).

@@ -1,6 +1,6 @@
 # Context
 
-This file gives the [improve-codebase-architecture skill](../.agents/skills/improve-codebase-architecture/SKILL.md) the domain language it needs to reason about deepening opportunities in this repo without re-discovering the domain.
+This file gives the [improve-codebase-architecture skill](https://github.com/eli-eric/eli-hmi/blob/main/.agents/skills/improve-codebase-architecture/SKILL.md) the domain language it needs to reason about deepening opportunities in this repo without re-discovering the domain.
 
 If you sharpen a term during a grilling conversation, edit it here.
 
@@ -55,4 +55,4 @@ Deepening candidates worth surfacing should typically:
 
 - Translating Confluence product specs into source files. Confluence stays canonical for product/spec.
 - Generating TS-type docs (TypeDoc et al.). The team prefers hand-written prose.
-- Renaming HMI subcomponents to satisfy uniform-case rules across all directories — [the policy already permits PascalCase for single-component files](../frontend/AGENTS.md) (per commit `e9965be`).
+- Renaming HMI subcomponents to satisfy uniform-case rules across all directories — [the policy already permits PascalCase for single-component files](https://github.com/eli-eric/eli-hmi/blob/main/frontend/AGENTS.md) (per commit `e9965be`).

@@ -38,7 +38,7 @@ A control-system HMI rendered in the browser, run from operator stations. The au
 | Theme | Use tokens from `src/app/globals.css` (`--color-*`, `--shadow-*`, `--border-radius-*`). |
 | Commit subjects | Short imperative; prefix Jira/issue id if present (`OPHMI-15: …`). |
 
-Detail: [`frontend/AGENTS.md`](../../frontend/AGENTS.md).
+Detail: [`frontend/AGENTS.md`](https://github.com/eli-eric/eli-hmi/blob/main/frontend/AGENTS.md).
 
 ## Test seams
 

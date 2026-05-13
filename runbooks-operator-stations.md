@@ -51,5 +51,5 @@ Operators authenticate via LDAP credentials. The dev bypass (`test`/`test`) only
 
 ## Source-of-truth READMEs
 
-- [frontend/README.md](../../frontend/README.md)
-- [frontend/AGENTS.md](../../frontend/AGENTS.md)
+- [frontend/README.md](https://github.com/eli-eric/eli-hmi/blob/main/frontend/README.md)
+- [frontend/AGENTS.md](https://github.com/eli-eric/eli-hmi/blob/main/frontend/AGENTS.md)

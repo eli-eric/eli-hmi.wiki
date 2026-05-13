@@ -24,7 +24,7 @@ See [[adr-0004-single-pv-write-endpoint]]. Two relevant properties:
 | Backend | Honors `POST /pv/<NAME>`? |
 | --- | --- |
 | Mock | ✓ (`writePvHandler` in `main.go`) |
-| Python | ✗ (read/monitor only today — see [its README](../../backend/python-websocket-server/README.md)) |
+| Python | ✗ (read/monitor only today — see [its README](https://github.com/eli-eric/eli-hmi/blob/main/backend/python-websocket-server/README.md)) |
 
 The mock is the only adapter that implements the write seam. The Python server has not yet grown a write path — when it does, it must honor this contract (or [[adr-0004-single-pv-write-endpoint]] must be revisited).
 

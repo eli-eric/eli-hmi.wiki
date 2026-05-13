@@ -54,4 +54,4 @@ This is brittle. A `vX.Y.Z` tagging policy is worth introducing — out of scope
 
 ## Source-of-truth README
 
-[`backend/python-websocket-server/README.md`](../../backend/python-websocket-server/README.md).
+[`backend/python-websocket-server/README.md`](https://github.com/eli-eric/eli-hmi/blob/main/backend/python-websocket-server/README.md).

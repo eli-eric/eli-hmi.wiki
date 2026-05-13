@@ -34,7 +34,7 @@ See [[reference-env-vars]] for the full list.
 
 ## Dev login
 
-Username `test`, password `test`. The bypass is in `ldap-auth.ts` and is gated by the literal-string match — it doesn't depend on `NODE_ENV`, so don't ship a build that has the bypass active by mistake. See [`frontend/src/lib/server/auth/README.md`](../../frontend/src/lib/server/auth/README.md) for the production wiring.
+Username `test`, password `test`. The bypass is in `ldap-auth.ts` and is gated by the literal-string match — it doesn't depend on `NODE_ENV`, so don't ship a build that has the bypass active by mistake. See [`frontend/src/lib/server/auth/README.md`](https://github.com/eli-eric/eli-hmi/blob/main/frontend/src/lib/server/auth/README.md) for the production wiring.
 
 ## Why the query param (not a header) for WebSocket
 

@@ -2,7 +2,7 @@
 
 Two vocabularies, cross-referenced.
 
-The **architecture vocabulary** comes from the [improve-codebase-architecture skill's LANGUAGE.md](../.agents/skills/improve-codebase-architecture/LANGUAGE.md) and is the source of truth — every doc and ADR in this tree uses these terms exactly.
+The **architecture vocabulary** comes from the [improve-codebase-architecture skill's LANGUAGE.md](https://github.com/eli-eric/eli-hmi/blob/main/.agents/skills/improve-codebase-architecture/LANGUAGE.md) and is the source of truth — every doc and ADR in this tree uses these terms exactly.
 
 The **domain vocabulary** comes from the EPICS / laser-control world the HMI controls.
 

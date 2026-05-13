@@ -20,7 +20,7 @@ Two adapters on the same nominal seam → this is a **real seam**, not hypotheti
 | --- | --- | --- |
 | `GET /ws/pvs` accepts `?auth=<jwt>` | ✓ | ✓ |
 | Reads (subscribe → push) | ✓ | ✓ (richer dialect) |
-| Writes via `POST /pv/<NAME>` | ✓ | ✗ (read/monitor only — see [its README](../../backend/python-websocket-server/README.md)) |
+| Writes via `POST /pv/<NAME>` | ✓ | ✗ (read/monitor only — see [its README](https://github.com/eli-eric/eli-hmi/blob/main/backend/python-websocket-server/README.md)) |
 | Synthetic value drift | ✓ | n/a (real PVs) |
 | REST-side helpers (`/pv/:n/:v`, `/mode/:p/:v`) | ✓ | n/a |
 | Health / stats endpoints | ✗ | ✓ (`/health/{live,ready}`, `/stats`, `/stats/ui`) |

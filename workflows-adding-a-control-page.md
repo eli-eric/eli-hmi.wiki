@@ -116,4 +116,4 @@ curl http://localhost:8080/pv/BI_INTERLOCK/true
 | A bespoke volume layout (anything non-uniform) | A React component in `parts/`, composed from `VolumePanel.*` |
 | A connector / valve diagram | `ConnectorLine.*` in `parts/` |
 
-See [[frontend-module-pages]] and the canonical [`src/lib/modules/README.md`](../../frontend/src/lib/modules/README.md).
+See [[frontend-module-pages]] and the canonical [`src/lib/modules/README.md`](https://github.com/eli-eric/eli-hmi/blob/main/frontend/src/lib/modules/README.md).

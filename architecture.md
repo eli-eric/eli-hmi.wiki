@@ -1,6 +1,6 @@
 # Architecture
 
-A map of the three top-level **modules** in the eli-hmi stack and the **seams** between them. Vocabulary follows the [improve-codebase-architecture skill](../.agents/skills/improve-codebase-architecture/LANGUAGE.md): *module, interface, implementation, seam, adapter, depth, leverage, locality.*
+A map of the three top-level **modules** in the eli-hmi stack and the **seams** between them. Vocabulary follows the [improve-codebase-architecture skill](https://github.com/eli-eric/eli-hmi/blob/main/.agents/skills/improve-codebase-architecture/LANGUAGE.md): *module, interface, implementation, seam, adapter, depth, leverage, locality.*
 
 ## Modules
 

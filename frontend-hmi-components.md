@@ -6,11 +6,11 @@ Reusable compound components under `frontend/src/components/hmi/`. The compound-
 
 | Component | Subcomponents | Domain | Canonical README |
 | --- | --- | --- | --- |
-| `VolumePanel` | `.SensorBar` `.Pump` `.TurbopumpBasic` `.Locking` `.Doors` `.Config` `.MasterKey` `.Interlocks` `.MultiVolumes` `.Container` `.WarningErrorControl` | Vacuum systems | [README](../../frontend/src/components/hmi/volume-panel/README.md) |
-| `ConnectorLine` | `.Line` `.Valve` `.Gate` `.GateConnected` `.LabelValue` `.ValveStatus` `.ValveControlStatus` | Vacuum systems | [README](../../frontend/src/components/hmi/connector-line/README.md) |
-| `LaserPanel` | `.General` `.Regen` `.Chillers` `.Flashlamps` `.Modbox` | Laser control (L4 OPCPA) | [README](../../frontend/src/components/hmi/laser-panel/README.md) |
-| `controls/` | `SectionCard` `DataRow` `DetailList` `usePvWrite` `ActionButton` `PresetIntegerInput` `CogToggle` `Values.{Float,Integer,String,BoolPill}` `WaveformSelect` | Reusable primitives (write controls + readouts) | [README](../../frontend/src/components/hmi/controls/README.md) |
-| `status-bar/` | (kebab-case directory; uniform-case carve-out applies — see [AGENTS](../../frontend/AGENTS.md)) | Connection status banner | — |
+| `VolumePanel` | `.SensorBar` `.Pump` `.TurbopumpBasic` `.Locking` `.Doors` `.Config` `.MasterKey` `.Interlocks` `.MultiVolumes` `.Container` `.WarningErrorControl` | Vacuum systems | [README](https://github.com/eli-eric/eli-hmi/blob/main/frontend/src/components/hmi/volume-panel/README.md) |
+| `ConnectorLine` | `.Line` `.Valve` `.Gate` `.GateConnected` `.LabelValue` `.ValveStatus` `.ValveControlStatus` | Vacuum systems | [README](https://github.com/eli-eric/eli-hmi/blob/main/frontend/src/components/hmi/connector-line/README.md) |
+| `LaserPanel` | `.General` `.Regen` `.Chillers` `.Flashlamps` `.Modbox` | Laser control (L4 OPCPA) | [README](https://github.com/eli-eric/eli-hmi/blob/main/frontend/src/components/hmi/laser-panel/README.md) |
+| `controls/` | `SectionCard` `DataRow` `DetailList` `usePvWrite` `ActionButton` `PresetIntegerInput` `CogToggle` `Values.{Float,Integer,String,BoolPill}` `WaveformSelect` | Reusable primitives (write controls + readouts) | [README](https://github.com/eli-eric/eli-hmi/blob/main/frontend/src/components/hmi/controls/README.md) |
+| `status-bar/` | (kebab-case directory; uniform-case carve-out applies — see [AGENTS](https://github.com/eli-eric/eli-hmi/blob/main/frontend/AGENTS.md)) | Connection status banner | — |
 
 ## When to use which
 
@@ -20,12 +20,12 @@ Reusable compound components under `frontend/src/components/hmi/`. The compound-
 
 ## Two flavours of readout
 
-`VolumePanel` readouts go through `PVDisplay` (icon + message on error). `LaserPanel` + `controls/Values` use a minimal `<>` glyph instead — the L4 wireframe specifies tight grid layouts where a full error UI would break the rhythm. Connection-lost feedback is centralised in a banner on the L4 page. See [laser-panel/README.md](../../frontend/src/components/hmi/laser-panel/README.md#readouts-valuestsx).
+`VolumePanel` readouts go through `PVDisplay` (icon + message on error). `LaserPanel` + `controls/Values` use a minimal `<>` glyph instead — the L4 wireframe specifies tight grid layouts where a full error UI would break the rhythm. Connection-lost feedback is centralised in a banner on the L4 page. See [laser-panel/README.md](https://github.com/eli-eric/eli-hmi/blob/main/frontend/src/components/hmi/laser-panel/README.md#readouts-valuestsx).
 
 ## Write controls
 
-All write controls (`ActionButton`, `PresetIntegerInput`, `WaveformSelect`) share one lifecycle via `usePvWrite()` (`components/hmi/controls/usePvWrite.ts`) — idle/pending/success/error plus `CogToggle` auto-close on success. The hook is the deep module behind the buttons. See [controls/README.md](../../frontend/src/components/hmi/controls/README.md#write-controls).
+All write controls (`ActionButton`, `PresetIntegerInput`, `WaveformSelect`) share one lifecycle via `usePvWrite()` (`components/hmi/controls/usePvWrite.ts`) — idle/pending/success/error plus `CogToggle` auto-close on success. The hook is the deep module behind the buttons. See [controls/README.md](https://github.com/eli-eric/eli-hmi/blob/main/frontend/src/components/hmi/controls/README.md#write-controls).
 
 ## Filename casing
 
-PascalCase for files whose export is a single React component (`VolumePanel.tsx`, `ActionButton.tsx`) is permitted in the `components/hmi/{controls,laser-panel,volume-panel,connector-line}/` subtrees. `status-bar/` uses kebab-case. **Don't mix within a directory.** See [AGENTS](../../frontend/AGENTS.md) and commit `e9965be`.
+PascalCase for files whose export is a single React component (`VolumePanel.tsx`, `ActionButton.tsx`) is permitted in the `components/hmi/{controls,laser-panel,volume-panel,connector-line}/` subtrees. `status-bar/` uses kebab-case. **Don't mix within a directory.** See [AGENTS](https://github.com/eli-eric/eli-hmi/blob/main/frontend/AGENTS.md) and commit `e9965be`.

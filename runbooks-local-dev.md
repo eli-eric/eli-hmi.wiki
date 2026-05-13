@@ -75,7 +75,7 @@ Only if you need to verify against a real EPICS network. See [[runbooks-running-
 
 If you're stuck on something not covered here, the canonical references are:
 
-- [frontend/README.md](../../frontend/README.md)
-- [frontend/AGENTS.md](../../frontend/AGENTS.md)
-- [backend/mockup-websocket-server/readme.md](../../backend/mockup-websocket-server/readme.md)
-- [backend/python-websocket-server/README.md](../../backend/python-websocket-server/README.md)
+- [frontend/README.md](https://github.com/eli-eric/eli-hmi/blob/main/frontend/README.md)
+- [frontend/AGENTS.md](https://github.com/eli-eric/eli-hmi/blob/main/frontend/AGENTS.md)
+- [backend/mockup-websocket-server/readme.md](https://github.com/eli-eric/eli-hmi/blob/main/backend/mockup-websocket-server/readme.md)
+- [backend/python-websocket-server/README.md](https://github.com/eli-eric/eli-hmi/blob/main/backend/python-websocket-server/README.md)

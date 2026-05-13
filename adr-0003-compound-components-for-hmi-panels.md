@@ -22,7 +22,7 @@ Affected **modules**: `VolumePanel`, `ConnectorLine`, `LaserPanel`. The reusable
 - **Positive — leverage.** Engineers compose pages from a small dot-namespaced grammar. The author does not need to know React state management.
 - **Positive — locality.** Bugs in panel logic concentrate in the panel's directory rather than propagating across pages.
 - **Negative.** Compound components are not the React community default; new contributors need to learn the pattern. The compound parent uses context which TypeScript-savvy contributors expect to find explicitly.
-- **Open.** Filename casing varies across HMI directories — see the AGENTS.md carve-out and [issue #33 / commit `e9965be`](../../frontend/AGENTS.md). Not a refactor target; documented and bounded.
+- **Open.** Filename casing varies across HMI directories — see the AGENTS.md carve-out and [issue #33 / commit `e9965be`](https://github.com/eli-eric/eli-hmi/blob/main/frontend/AGENTS.md). Not a refactor target; documented and bounded.
 
 ## Alternatives considered
 

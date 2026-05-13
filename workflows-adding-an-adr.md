@@ -15,7 +15,7 @@ Write an ADR when:
 - bug fixes
 - choices that are self-evident from the code or its tests
 - ephemeral decisions ("not worth it right now")
-- anything the [architecture skill's SKILL.md](../../.agents/skills/improve-codebase-architecture/SKILL.md) would call "self-evident choices"
+- anything the [architecture skill's SKILL.md](https://github.com/eli-eric/eli-hmi/blob/main/.agents/skills/improve-codebase-architecture/SKILL.md) would call "self-evident choices"
 
 If you're not sure, the heuristic from the skill applies: *would a future architecture review re-suggest this if the ADR didn't exist?* If yes, write it.
 
@@ -51,7 +51,7 @@ Short list, with one-line reason each was rejected.
 
 ## Vocabulary
 
-Use the architecture vocabulary from [[glossary]] and the [LANGUAGE.md](../../.agents/skills/improve-codebase-architecture/LANGUAGE.md) **exactly**: *module / interface / implementation / adapter / depth / seam / leverage / locality*. Don't drift into *component / service / API / boundary*.
+Use the architecture vocabulary from [[glossary]] and the [LANGUAGE.md](https://github.com/eli-eric/eli-hmi/blob/main/.agents/skills/improve-codebase-architecture/LANGUAGE.md) **exactly**: *module / interface / implementation / adapter / depth / seam / leverage / locality*. Don't drift into *component / service / API / boundary*.
 
 ## After writing
 

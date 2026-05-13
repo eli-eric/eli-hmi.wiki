@@ -40,7 +40,7 @@ This is `ModuleControlPage`'s **depth**: a small interface (`config + bottomRow`
 
 Pass **logical** names. `useWebSocketData` applies the dev-prefix on subscribe. See [[reference-pv-naming]].
 
-Several existing entries carry placeholder PV names — they are deliberate, not oversights. See [`frontend/src/lib/modules/README.md`](../../frontend/src/lib/modules/README.md#deliberate-placeholders).
+Several existing entries carry placeholder PV names — they are deliberate, not oversights. See [`frontend/src/lib/modules/README.md`](https://github.com/eli-eric/eli-hmi/blob/main/frontend/src/lib/modules/README.md#deliberate-placeholders).
 
 ## Tests
 

@@ -8,7 +8,7 @@ This tree mirrors to the [GitHub Wiki](https://github.com/eli-eric/eli-hmi/wiki)
 
 - [[architecture]] — all three modules and the seams between them
 - [[glossary]] — domain (PV, EPICS, …) ⨯ architecture vocabulary
-- [[context]] — `CONTEXT.md` shape for the [improve-codebase-architecture skill](../.agents/skills/improve-codebase-architecture/SKILL.md)
+- [[context]] — `CONTEXT.md` shape for the [improve-codebase-architecture skill](https://github.com/eli-eric/eli-hmi/blob/main/.agents/skills/improve-codebase-architecture/SKILL.md)
 
 ## Frontend
 
