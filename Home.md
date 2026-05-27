@@ -53,6 +53,7 @@ This tree mirrors to the [GitHub Wiki](https://github.com/eli-eric/eli-hmi/wiki)
 - [[adr-0007-l4-custom-shell-not-modulecontrolpage]]
 - [[adr-0008-laser-specs-location]]
 - [[adr-0009-shared-ws-protocol-contract]]
+- [[adr-0010-per-laser-yaml-config]]
 
 ## Workflows
 
