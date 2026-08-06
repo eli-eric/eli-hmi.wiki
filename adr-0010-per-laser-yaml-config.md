@@ -1,6 +1,6 @@
 # ADR-0010: Per-laser L4 OPCPA config as full PV names in YAML (zod-validated)
 
-**Status:** Accepted
+**Status:** Accepted; loading mechanism superseded by [[adr-0011-runtime-zone-config]] (YAML/zod format stands; the file now lives in the zone-config dir and is read at runtime, not at build)
 **Date:** 2026-05-25
 **Deciders:** ELI-HMI team (L4 OPCPA workstream)
 **Supersedes:** [[adr-0008-laser-specs-location]]; supersedes the read-PV registry of [[adr-0006-pv-name-registry-l4-opcpa]] (command PVs excepted)
