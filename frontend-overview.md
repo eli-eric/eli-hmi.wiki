@@ -11,7 +11,7 @@ A control-system HMI rendered in the browser, run from operator stations. The au
 | Path | Role |
 | --- | --- |
 | `app/` | Routes (App Router), providers, layouts. |
-| `app/(modules)/<m>-controls/` | One route per control module — usually a 5-line `<ModuleControlPage>` call. |
+| `app/(modules)/<m>-controls/` | One route per control module: a dynamic server entry loads mounted YAML and a colocated client view composes `<ModuleControlPage>`. |
 | `app/(modules)/l4-opcpa/` | Exception: custom shell, custom PV registry. [[frontend-l4-opcpa]] |
 | `app/providers/` | `WebSocketProvider`, session provider, theme. |
 | `components/hmi/` | Compound HMI components: `VolumePanel`, `ConnectorLine`, `LaserPanel`, `StatusBar`, `controls/`. [[frontend-hmi-components]] |
@@ -20,7 +20,7 @@ A control-system HMI rendered in the browser, run from operator stations. The au
 | `lib/websocket/` | WS client adapter — `useWebSocket`, `useWebSocketData`, `PVDisplay`, `WebSocketProvider`. [[frontend-websocket-client]] |
 | `lib/settings/` | Runtime zone schema, YAML loader, and route helpers. [[frontend-zones]] |
 | `lib/runtime-config/` | Client context populated by `/api/runtime-config`. |
-| `lib/modules/` | `ModuleConfig` types + per-module configs. [[frontend-module-pages]] |
+| `lib/modules/` | `ModuleConfig` schema/types + mounted-YAML loader. [[frontend-module-pages]] |
 | `lib/server/auth/` | NextAuth + LDAP. [[frontend-auth]] |
 | `lib/utils/pv-helpers.ts` | `getPrefixedPV`, `getFormattedValue`. [[reference-pv-naming]] |
 | `lib/api/pvs.ts` | `pvWrite()` — the single PV-write adapter onto `POST /pv/<NAME>`. |
@@ -50,4 +50,7 @@ The split is itself an example of *adapter vs implementation*: same interface (`
 
 ## Coverage gate
 
-`.gitlab-ci.yml` `frontend-test` enforces 70/70/70/60 over TypeScript sources in `src/lib/websocket/**`, `src/lib/settings/**`, `src/proxy.ts`, and `src/components/module-page/**` (the parts most expensive to break).
+`.gitlab-ci.yml` `frontend-test` enforces 70/70/70/60 over TypeScript sources
+in `src/lib/websocket/**`, `src/lib/settings/**`, `src/lib/modules/**`,
+`src/proxy.ts`, and `src/components/module-page/**` (the parts most expensive
+to break).
