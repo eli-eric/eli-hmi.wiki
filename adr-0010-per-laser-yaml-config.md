@@ -5,6 +5,14 @@
 **Deciders:** ELI-HMI team (L4 OPCPA workstream)
 **Supersedes:** [[adr-0008-laser-specs-location]]; supersedes the read-PV registry of [[adr-0006-pv-name-registry-l4-opcpa]] (command PVs excepted)
 
+> **Amended (CSI-861 follow-up):** the generated JSON Schemas this ADR
+> describes were removed. They only ever powered editor autocomplete, the
+> controls team requires their config repo to hold hand-written YAML and
+> nothing else, and its members edit in different editors, so the feature had
+> no dependable consumer. Zod remains the single source for validation and
+> types; the config format is now documented in prose under `eli-hmi-config/`,
+> and `validate:config` also ships as a container image.
+
 ## Context
 
 [[adr-0008-laser-specs-location]] put per-laser topology in a TypeScript
