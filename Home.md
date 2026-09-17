@@ -55,6 +55,7 @@ This tree mirrors to the [GitHub Wiki](https://github.com/eli-eric/eli-hmi/wiki)
 - [[adr-0009-shared-ws-protocol-contract]]
 - [[adr-0010-per-laser-yaml-config]]
 - [[adr-0011-runtime-zone-config]]
+- [[adr-0012-in-repo-config]]
 
 ## Workflows
 

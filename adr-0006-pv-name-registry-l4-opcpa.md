@@ -1,6 +1,6 @@
 # ADR-0006: PV name registry for L4 OPCPA
 
-**Status:** Partially superseded by [[adr-0010-per-laser-yaml-config]] and [[adr-0011-runtime-zone-config]] — read/write *signal* PV names now live as full strings in the zone-referenced runtime YAML, not assembled by builders. Only the **command** vocabulary (`LASER_COMMANDS` + `pv.cmd`) remains in `pv-names.ts`.
+**Status:** Partially superseded by [[adr-0010-per-laser-yaml-config]] and [[adr-0012-in-repo-config]] — read/write *signal* PV names now live as full strings in the module's per-zone YAML, not assembled by builders. Only the **command** vocabulary (`LASER_COMMANDS` + `pv.cmd`) remains in `pv-names.ts`.
 **Date:** 2025-09-15
 **Deciders:** ELI-HMI team (L4 OPCPA workstream)
 
